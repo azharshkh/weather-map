@@ -1,0 +1,155 @@
+@import "leaflet/dist/leaflet.css";
+
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1e1e2f;
+  color: #f0f0f0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Light Mode */
+.app.light {
+  background-color: #f3f3f3;
+  color: #222;
+}
+
+/* Container */
+.app {
+  max-width: 500px;
+  margin: 3rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(100, 255, 255, 0.2);
+  background: rgba(40, 40, 60, 0.8);
+  transition: all 0.3s ease;
+}
+
+.app.light {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  background: #fff;
+}
+
+/* Header */
+h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  text-shadow: 0 0 3px cyan;
+}
+
+/* Toggle Button */
+.mode-toggle {
+  display: block;
+  margin: 0 auto 1rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #444;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.app.light .mode-toggle {
+  background: #ddd;
+  color: #000;
+}
+
+.mode-toggle:hover {
+  background: teal;
+  color: white;
+}
+
+/* Input */
+input[type="text"] {
+  display: block;
+  width: 100%;
+  margin: 1rem 0;
+  font-size: 1rem;
+  border-radius: 6px;
+  outline: none;
+  background: #2c2c3d;
+  color: white;
+  box-shadow: 0 0 5px cyan;
+  transition: box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus {
+  box-shadow: 0 0 10px cyan;
+}
+
+.app.light input[type="text"] {
+  background: #fdfdfd;
+  color: black;
+  box-shadow: 0 0 4px #aaa;
+}
+
+.app.light input[type="text"]:focus {
+  box-shadow: 0 0 8px #666;
+}
+
+/* Buttons */
+button {
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: teal;
+  color: white;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+  display: block;
+  margin: 1rem auto;
+}
+
+button:hover {
+  background-color: #008080cc;
+}
+
+/* Result Box */
+.result {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: 10px;
+  background-color: rgba(0, 255, 255, 0.05);
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.app.light .result {
+  background-color: rgba(0, 0, 0, 0.03);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Paragraphs inside result */
+.result p {
+  margin: 0.4rem 0;
+  font-size: 1rem;
+  padding: 0.3rem;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.result p:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.app.light .result p:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Error Message */
+.error {
+  color: violet;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 1rem;
+}
